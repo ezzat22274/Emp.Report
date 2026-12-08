@@ -6,7 +6,7 @@ An interactive Human Resources Analytics dashboard built using Power BI to analy
 
 ## 📊 Dashboard Preview
 
-![HR Analytics Dashboard](Dashboard-preview.png)
+![HR Analytics Dashboard](dashboard-preview.png)
 
 🎯 Business Objectives
 
