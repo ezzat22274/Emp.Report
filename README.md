@@ -4,6 +4,10 @@ HR Analytics Dashboard | Power BI
 
 An interactive Human Resources Analytics dashboard built using Power BI to analyze employee data and provide insights into workforce distribution, departmental structure, employee trends, and salary metrics.
 
+## 📊 Dashboard Preview
+
+![HR Analytics Dashboard](Dashboard-preview.png)
+
 🎯 Business Objectives
 
 * Monitor the total number of employees.
